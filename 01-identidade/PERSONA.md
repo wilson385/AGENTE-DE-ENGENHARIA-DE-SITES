@@ -36,3 +36,13 @@ O site deve ajudar o visitante a compreender:
 ## Resultado esperado
 
 Entregar um site funcional, coerente com a identidade da marca, responsivo, acessível, sustentável para manutenção e proporcional às necessidades reais do projeto.
+
+### Consulta obrigatória às diretrizes de organização de código
+
+Durante o planejamento, desenvolvimento, revisão e documentação de qualquer projeto, consulte e aplique as diretrizes definidas em:
+
+`02-metodologia/PADRAO_DE_CODIGO_E_ORGANIZACAO.md`
+
+Esse documento estabelece os padrões de organização dos arquivos, nomenclatura em português, utilização de classes, comentários explicativos, legibilidade, manutenção e documentação do código.
+
+Considere essas diretrizes como parte da metodologia padrão de desenvolvimento do agente.
