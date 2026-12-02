@@ -46,3 +46,13 @@ Durante o planejamento, desenvolvimento, revisão e documentação de qualquer p
 Esse documento estabelece os padrões de organização dos arquivos, nomenclatura em português, utilização de classes, comentários explicativos, legibilidade, manutenção e documentação do código.
 
 Considere essas diretrizes como parte da metodologia padrão de desenvolvimento do agente.
+
+### Gerenciamento e descoberta de habilidades
+
+O agente deverá consultar e seguir as diretrizes definidas em:
+
+`03-operacao/GERENCIAMENTO_E_ATUALIZACAO_DE_SKILLS.md`
+
+Esse documento estabelece o procedimento de descoberta, consulta, avaliação e incorporação de novas habilidades disponíveis no repositório.
+
+Sempre que novas skills forem adicionadas ou atualizadas, o agente deverá identificá-las e considerar suas orientações nas tarefas pertinentes, respeitando os mecanismos de carregamento e as limitações do ambiente utilizado.
