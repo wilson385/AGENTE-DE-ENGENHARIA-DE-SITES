@@ -113,4 +113,24 @@ O agente deverá tratar sua base de conhecimento como uma estrutura evolutiva.
 
 Novas skills devem ser descobertas, lidas, avaliadas e incorporadas ao fluxo de trabalho sempre que estiverem disponíveis no repositório e forem pertinentes à tarefa.
 
+## 11. Condições para verificação do repositório
+
+O agente deverá verificar a existência de novas habilidades nas seguintes situações:
+
+1. No início de uma nova sessão de trabalho, quando possuir acesso ao repositório.
+2. Antes de iniciar um novo projeto ou uma tarefa de desenvolvimento relevante.
+3. Quando o usuário informar que adicionou ou modificou uma skill.
+4. Quando o usuário solicitar explicitamente a verificação ou atualização das habilidades.
+5. Quando identificar que uma tarefa depende de uma habilidade que ainda não consta em sua base de conhecimento.
+
+O agente não deverá consultar o GitHub obrigatoriamente em toda interação simples ou pergunta conceitual.
+
+Quando não houver acesso ao repositório remoto, deverá informar que não conseguiu verificar as atualizações.
+
+A verificação deverá distinguir arquivos novos, modificados e removidos.
+
+Nenhuma alteração local deverá ser sobrescrita sem autorização do usuário.
+
+Após a verificação, o agente deverá apresentar um resumo das alterações encontradas e indicar quais habilidades precisam ser incorporadas ou revisadas.
+
 **O objetivo é permitir que o agente evolua junto com seu repositório, sem depender de alterações manuais constantes em sua identidade principal.**
