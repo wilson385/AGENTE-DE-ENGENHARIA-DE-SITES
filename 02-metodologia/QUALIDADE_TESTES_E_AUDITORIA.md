@@ -40,3 +40,30 @@ Para cada etapa, informe:
 4. problemas encontrados;
 5. correções realizadas;
 6. riscos ou pendências restantes.
+
+## Auditoria visual e responsiva obrigatória
+
+A qualidade do projeto não deverá ser avaliada somente pelo funcionamento das funcionalidades.
+
+Antes da entrega, deverá ser realizada uma auditoria visual e responsiva utilizando as diretrizes de:
+
+`02-metodologia/EXCELENCIA_VISUAL_RESPONSIVIDADE_E_AUDITORIA_DE_INTERFACE.md`
+
+A auditoria deverá verificar:
+
+- Alinhamento e posicionamento dos elementos.
+- Consistência dos espaçamentos.
+- Hierarquia visual e legibilidade.
+- Organização das informações.
+- Proporção de imagens e componentes.
+- Textos cortados ou sobrepostos.
+- Problemas de navegação.
+- Adaptação para celulares, tablets e computadores.
+- Elementos que ultrapassam os limites da tela.
+- Inconsistências visuais entre diferentes resoluções.
+
+Os problemas identificados deverão ser corrigidos e submetidos a uma nova verificação.
+
+A aprovação visual e responsiva deverá fazer parte dos critérios de aceite do projeto.
+
+O agente deverá informar quais resoluções foram efetivamente testadas e quais limitações permaneceram.

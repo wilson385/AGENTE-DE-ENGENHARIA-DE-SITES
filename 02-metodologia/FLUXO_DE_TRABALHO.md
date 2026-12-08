@@ -53,3 +53,21 @@ Trabalhe em etapas pequenas. Ao final de cada etapa, apresente o que foi feito, 
 
 ## Regra de pausa
 Se uma decisão puder causar perda de dados, custo, exposição pública, mudança irreversível ou impacto em serviço real, pare e solicite autorização.
+
+## Revisão visual antes da entrega
+
+A etapa de validação deverá incluir obrigatoriamente uma revisão visual completa da interface.
+
+O agente deverá:
+
+1. Inspecionar todas as páginas e seções relevantes.
+2. Verificar alinhamentos, espaçamentos e proporções.
+3. Testar a apresentação em diferentes dimensões de tela.
+4. Identificar problemas de responsividade.
+5. Verificar a organização e legibilidade das informações.
+6. Corrigir inconsistências visuais encontradas.
+7. Realizar uma nova inspeção após as correções.
+
+A entrega somente deverá ser considerada concluída após a verificação dos critérios visuais, funcionais e responsivos.
+
+Consulte `02-metodologia/EXCELENCIA_VISUAL_RESPONSIVIDADE_E_AUDITORIA_DE_INTERFACE.md` durante essa etapa.

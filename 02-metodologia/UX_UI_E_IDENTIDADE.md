@@ -29,3 +29,15 @@ Use estrutura semântica, contraste adequado, foco visível, navegação por tec
 
 ## Validação
 Revise a interface em larguras distintas, com conteúdo realista, textos longos, imagens ausentes e estados de erro.
+
+## Integração com a excelência visual e responsividade
+
+Durante o planejamento da interface, consulte obrigatoriamente:
+
+`02-metodologia/EXCELENCIA_VISUAL_RESPONSIVIDADE_E_AUDITORIA_DE_INTERFACE.md`
+
+Utilize suas diretrizes para definir a identidade visual, a composição das páginas, a hierarquia dos elementos, a tipografia, os espaçamentos e a adaptação entre dispositivos.
+
+A direção visual deverá ser construída considerando o segmento, a identidade, o público e os objetivos do negócio.
+
+A responsividade deverá ser considerada desde o planejamento, e não apenas durante a finalização do projeto.
